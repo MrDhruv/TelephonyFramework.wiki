@@ -54,4 +54,4 @@ The <b>android.telephony.TelephonyManager</b> class provides information about t
         boolean isRoaming=tm.isNetworkRoaming();  
 
 <h2>Android Manifest file required following permission </h2>
-<uses-permission android:name="android.permission.READ_PHONE_STATE"/>   
+<p><uses-permission android:name="android.permission.READ_PHONE_STATE">   </p>
