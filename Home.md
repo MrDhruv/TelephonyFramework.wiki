@@ -20,7 +20,7 @@ e.g.
 The <b>android.telephony.TelephonyManager</b> class provides information about the telephony services such as subscriber id, sim serial number, phone network type etc. Moreover, you can determine the phone state etc.
 
 <br>
- //Get the instance of TelephonyManager  
+ //Get the instance of TelephonyManager  <br>
         TelephonyManager  tm=(TelephonyManager)getSystemService(Context.TELEPHONY_SERVICE);  
          
         //Calling the methods of TelephonyManager the returns the information  
@@ -52,3 +52,6 @@ The <b>android.telephony.TelephonyManager</b> class provides information about t
           
         //getting information if phone is in roaming  
         boolean isRoaming=tm.isNetworkRoaming();  
+
+<h2>Android Manifest file required following permission <h2>
+<uses-permission android:name="android.permission.READ_PHONE_STATE"/>   
