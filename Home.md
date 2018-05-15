@@ -15,3 +15,40 @@ Telecom framework overview
  ==>A ConnectionService implementation is responsible for connecting calls to another party using some means (e.g. VOIP). The most common ConnectionService implementation on a phone is the Telephony ConnectionService which is responsible for connecting carrier calls. 
 
  A InCallService implementation is responsible for providing a user interface to calls managed by Telecom and for providing the user with a means to control and interact with these calls. The Phone app bundled with a device is the most common example of an implementation of an InCallService . 
+
+e.g.
+The <b>android.telephony.TelephonyManager</b> class provides information about the telephony services such as subscriber id, sim serial number, phone network type etc. Moreover, you can determine the phone state etc.
+
+<br>
+ //Get the instance of TelephonyManager  
+        TelephonyManager  tm=(TelephonyManager)getSystemService(Context.TELEPHONY_SERVICE);  
+         
+        //Calling the methods of TelephonyManager the returns the information  
+        String IMEINumber=tm.getDeviceId();  
+        String subscriberID=tm.getDeviceId();  
+        String SIMSerialNumber=tm.getSimSerialNumber();  
+        String networkCountryISO=tm.getNetworkCountryIso();  
+        String SIMCountryISO=tm.getSimCountryIso();  
+        String softwareVersion=tm.getDeviceSoftwareVersion();  
+        String voiceMailNumber=tm.getVoiceMailNumber();  
+          
+        //Get the phone type  
+        String strphoneType="";  
+          
+        int phoneType=tm.getPhoneType();  
+  
+        switch (phoneType)   
+        {  
+                case (TelephonyManager.PHONE_TYPE_CDMA):  
+                           strphoneType="CDMA";  
+                               break;  
+                case (TelephonyManager.PHONE_TYPE_GSM):   
+                           strphoneType="GSM";                
+                               break;  
+                case (TelephonyManager.PHONE_TYPE_NONE):  
+                            strphoneType="NONE";                
+                                break;  
+         }  
+          
+        //getting information if phone is in roaming  
+        boolean isRoaming=tm.isNetworkRoaming();  
