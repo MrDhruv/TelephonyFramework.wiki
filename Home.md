@@ -53,5 +53,5 @@ The <b>android.telephony.TelephonyManager</b> class provides information about t
         //getting information if phone is in roaming  
         boolean isRoaming=tm.isNetworkRoaming();  
 
-<h2>Android Manifest file required following permission <h2>
+<h2>Android Manifest file required following permission </h2>
 <uses-permission android:name="android.permission.READ_PHONE_STATE"/>   
