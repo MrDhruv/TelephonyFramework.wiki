@@ -14,7 +14,7 @@ The Android Telecom framework manages audio and video calls on an Android device
 <ol>
 <l1>
  A ConnectionService implementation is responsible for connecting calls to another party using some means (e.g. VOIP). The most common ConnectionService implementation on a phone is the Telephony ConnectionService which is responsible for connecting carrier calls. 
- </li>
+ </li><br>
  <l1>A InCallService implementation is responsible for providing a user interface to calls managed by Telecom and for providing the user with a means to control and interact with these calls. The Phone app bundled with a device is the most common example of an implementation of an InCallService . </li>
 </ol>
 
